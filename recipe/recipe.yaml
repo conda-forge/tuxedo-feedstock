@@ -1,5 +1,5 @@
 context:
-  version: "2026.8.1"
+  version: "2026.12.1"
 
 package:
   name: tuxedo
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/webstonehq/tuxedo/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3135e38b61bdf12f751143b5f704ebd3b1ec6f25dd7625baeb7f7f30e56b13ea
+  sha256: 02ee9e98673432c7bb1b8b1132f06f34f29f909c4a627c5d9449759d7ea13526
 
 build:
   number: 0
